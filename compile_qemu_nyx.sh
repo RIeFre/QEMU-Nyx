@@ -41,7 +41,7 @@ if [ ! -f "/usr/lib/libxdc.so" ] || [ ! -f "/usr/include/libxdc.h" ]; then
   cd ..
 fi
 
-./configure --target-list=x86_64-softmmu --enable-gtk --disable-werror --disable-capstone --disable-libssh --enable-nyx --disable-tools
+./configure --target-list=x86_64-softmmu --disable-gtk --disable-werror --disable-capstone --disable-libssh --enable-nyx --disable-tools
 #--enable-sanitizers
 
 if [ -f GNUmakefile ]; then
